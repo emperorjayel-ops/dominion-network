@@ -398,6 +398,20 @@
 li p.uf-in{margin:0 0 8px}
 li p.uf-in:last-child{margin-bottom:0}
 </style>
+
+<style id="benchmark-style">
+/* Benchmark rebuild 2026-12-09 — streaming structure (YouTube / Netflix / Hulu patterns):
+   one persistent primary nav, hero + grouped card rows on Home, 48px targets. */
+.primary-nav{position:sticky;top:96px;z-index:29;display:flex;flex-wrap:wrap;gap:8px;background:rgba(8,20,38,.97);border:1px solid var(--line-gold);border-radius:14px;padding:8px;margin:10px 0 4px}
+.primary-nav a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);text-decoration:none;font-weight:700;font-size:.98rem}
+.primary-nav a:hover,.primary-nav a:focus{border-color:var(--gold-dim);color:#fff}
+.primary-nav a.active{background:var(--gold);border-color:var(--gold);color:#141005}
+@media(max-width:680px){.primary-nav{top:92px}.primary-nav a{flex:1 1 30%;font-size:.92rem;padding:10px 6px}}
+.home-row{margin-top:26px}
+.home-row>h3{font-family:"Cinzel",serif;color:#fff;font-size:1.18rem;margin:0 0 4px}
+.home-row .explore-grid{margin-top:10px}
+.tabbar a{min-height:48px}
+</style>
 </head>
 <body>
 <div id="ops-langbar" style="position:sticky;top:0;z-index:2147483000;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:8px 14px;background:#0c1526;border-bottom:2px solid #c9a227;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
@@ -431,7 +445,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <a href="#/links">Links</a><a href="#/wallets">Wallets</a><a href="#/payments">BTC Payments</a>
       <a href="#/alpine">Alpine Gold API</a><a href="#/backoffice">Back Offices</a>
       <a href="#/media">Chat · Video · Streaming</a><a href="#/opensource">Open Source Code</a><a href="#/tools">Tools</a><a href="#/voip">VoIP</a>
-      <a href="#/install">Private Install</a><a href="#/launch">Launch Checklist</a><a href="#/film-challenge">Film Challenge</a><a class="hot" href="#/training">Training &amp; Certification</a>
+      <a href="#/install">Private Install</a><a href="#/launch">Launch Checklist</a><a href="#/film-challenge">Self-Growth Contest</a><a class="hot" href="#/training">Training &amp; Certification</a>
     </nav>
   </aside>
 
@@ -446,6 +460,14 @@ li p.uf-in:last-child{margin-bottom:0}
     </div>
     <a class="tb-hot" href="#/training">Training &amp; Certification</a>
   </div>
+  <nav class="primary-nav" aria-label="Primary">
+    <a href="#/home">Home</a>
+    <a href="#/watch">Watch</a>
+    <a href="#/live">Live</a>
+    <a href="#/channels">Channels</a>
+    <a href="#/community">Community</a>
+    <a href="#/more">More</a>
+  </nav>
 
   <header class="hero page active" id="top" data-page="home">
     <div class="brand-lockup">
@@ -486,6 +508,57 @@ li p.uf-in:last-child{margin-bottom:0}
       <a class="story" href="#/live"><span class="ring"><span class="ava">PS</span></span><small>Peach State Radio</small></a>
     </div>
 
+
+    <!-- Home browse rows (streaming pattern: hero, then grouped rows of cards; every card opens its own page) -->
+    <div class="menu-group home-row"><h3>Watch &amp; Social</h3>
+      <div class="explore-grid" style="margin-top:0">
+        <a href="#/home">Home Feed<span>The social front door</span></a>
+        <a href="#/watch">Watch<span>Shows, music, education, live TV, radio</span></a>
+        <a href="#/live">Live<span>On air now, schedule, pay-per-view</span></a>
+        <a href="#/channels">Channels<span>Network and station partner channels</span></a>
+        <a href="#/community">Community<span>Profiles, posts, conversation</span></a>
+        <a href="#/media">Media<span>Chat, video chat, streaming, virtual theater</span></a>
+        <a href="#/voip">VoIP<span>Voice calling, the open-source way</span></a>
+      </div>
+    </div>
+    <div class="menu-group home-row"><h3>Programs</h3>
+      <div class="explore-grid" style="margin-top:0">
+        <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
+        <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
+        <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
+        <a href="#/team">Team<span>The people on file</span></a>
+        <a href="#/experience">Treasurer Experience<span>Background of the network's Treasurer</span></a>
+        <a href="#/bartlett">Bartlett Media<span>Hon. Dr. Deborah Bartlett — background</span></a>
+        <a href="#/launch">Launch Checklist<span>What is ready, what is waiting</span></a>
+      </div>
+    </div>
+    <div class="menu-group home-row"><h3>Business &amp; Tools</h3>
+      <div class="explore-grid" style="margin-top:0">
+        <a href="#/backoffice">Back Offices<span>Member and administrator demo doors</span></a>
+        <a href="#/payments">BTC Payments<span>Real Bitcoin payment requests</span></a>
+        <a href="#/wallets">Wallets<span>Wallet connections</span></a>
+        <a href="#/alpine">Alpine Gold API<span>Gold-backed currency door</span></a>
+        <a href="#/opensource">Open Source Code<span>The credited open-source bases</span></a>
+        <a href="#/tools">Tools<span>Network tools</span></a>
+        <a href="#/install">Private Install<span>Add Dominion to a phone</span></a>
+        <a href="#/clear-magic-mall">Clear Magic Mall<span>The family marketplace</span></a>
+      </div>
+    </div>
+    <div class="menu-group home-row"><h3>Information</h3>
+      <div class="explore-grid" style="margin-top:0">
+        <a href="#/press">Press Release<span>Network announcements</span></a>
+        <a href="#/contacts">Contacts<span>Reach the network</span></a>
+        <a href="#/links">Links<span>Network links</span></a>
+      </div>
+    </div>
+
+  <a class="fc-banner" href="#/film-challenge">
+    <div class="fc-kicker">The Dominion Self-Growth Contest</div>
+    <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
+    <p>Not a competition. Post your own music, music video, or movie. Reach the level, and the Dominion Network distribution deal is yours.</p>
+    <span class="fc-cta">See the Self-Growth Contest →</span>
+  </a>
+
     <div class="sec-head" style="margin-top:14px"><h2>Home Feed</h2><span class="tag">Social · Sample feed</span></div>
     <p class="sec-intro">The Dominion social front door — shows, music, teaching, and community posts from the network's channels. <strong>Sample feed:</strong> the posts, counts, and live badges below are illustrative previews of the Dominion experience, in the network's own voice. The <strong>CEO Network is broadcasting now</strong> with Hon. Dr. Deborah Bartlett; <strong>Dominion partner stations launch in 2027</strong>. Posts you write on the <a href="#/community">Community page</a> appear at the top of this feed on this device.</p>
     <a class="composer-teaser" href="#/community"><span class="avatar">G</span><span>Share an update with the Dominion community…</span></a>
@@ -517,25 +590,13 @@ li p.uf-in:last-child{margin-bottom:0}
       <a href="#/media">Media<span>Chat, video, streaming, theater &amp; games</span></a>
       <a href="#/voip">VoIP<span>Voice calling, the open-source way</span></a>
       <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
-      <a href="#/film-challenge">Film Challenge<span>The Dominion 7-Day AI Film Challenge — make your own film</span></a>
+      <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
       <a href="#/payments">BTC Payments<span>Real Bitcoin payment requests</span></a>
       <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
     </div>
   </header>
-  <a class="fc-banner" href="#/film-challenge">
-    <div class="fc-kicker">The Dominion Self-Growth Contest · Film Challenge</div>
-    <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
-    <p>Not a competition. Post your own music, music video, or movie. Reach the level, and the Dominion Network distribution deal is yours.</p>
-    <span class="fc-cta">See the Film Challenge →</span>
-  </a>
 
-  <nav class="tabs" aria-label="Sections">
-    <a href="#/home">Home</a><a href="#/watch">Watch</a><a href="#/live">Live</a><a href="#/channels">Channels</a><a href="#/community">Community</a>
-    <a href="#/partnership">Partnership</a><a href="#/team">Team</a><a href="#/experience">Experience</a><a href="#/bartlett">Bartlett Media</a><a href="#/press">Press</a><a href="#/contacts">Contacts</a><a href="#/links">Links</a>
-    <a href="#/wallets">Wallets</a><a href="#/payments">BTC Payments</a><a href="#/alpine">Alpine Gold API</a>
-    <a href="#/backoffice">Back Offices</a><a href="#/media">Media</a><a href="#/opensource">Open Source</a><a href="#/tools">Tools</a>
-    <a href="#/voip">VoIP</a><a href="#/install">Private Install</a><a href="#/launch">Launch</a><a href="#/film-challenge">Film Challenge</a><a class="hot" href="#/training">Training &amp; Certification</a>
-  </nav>
+
 
   <!-- CLEAR MAGIC MALL -->
   <section class="page" id="clear-magic-mall" data-page="clear-magic-mall">
@@ -1848,7 +1909,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
       <p>Not a competition. You compete only with yourself. Post your own work, grow it, reach the level — the deal is yours.</p>
     </div>
-    <div class="sec-head"><h2>Dominion 7-Day AI Film Challenge</h2><span class="tag">Dates to be announced</span></div>
+    <div class="sec-head"><h2>Dominion Self-Growth Contest</h2><span class="tag">Dates to be announced</span></div>
     <p class="sec-intro">The first contest of its kind — <strong>a contest on self-growth</strong>, on Dominion Network. This is <strong>not a competition</strong>: there is no single winner and nobody has to beat anybody. <strong>Everybody who joins can win.</strong> Entry is free. Your content <strong>runs for 60 days for review</strong> — reach the level before the run ends and the prize is yours automatically, no waiting out the 60 days. Miss it, and that content's run is done: the next cycle starts when you add more content — and your followers and your history carry over.</p>
     <div class="grid">
       <div class="card">
@@ -1882,8 +1943,8 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="card">
         <h3>The level</h3>
         <p>Your content lives on the <strong>Dominion channel</strong>, and people come and <strong>watch it</strong>. This is <strong>not voting</strong> — no votes or likes are sold or counted, and nobody has to like anything; they just come and watch.</p>
-        <p>Reach <strong>over 1,000,000 genuine views on one single piece of your content</strong> or <strong>over 100,000 subscribers</strong> and you have reached the level. The views mark is per piece — views are never added up across pieces. The subscribers mark is collective — your followers build up across everything you post — <strong>the prize is yours automatically</strong>. Reach it before your 60 days are up and you win right then — no waiting out the run. At 60 days, the instructors review your work from those 60 days and rule made-it-or-not; if not, that content's run is done — it is disqualified for that cycle — and the next cycle starts when you add more content: one single piece cannot carry you into the next cycle by itself; you put up more content every 60 days. You are not out — you continue, and you can try again. <strong>Your progress carries over:</strong> your followers and your history are never reset — followers gained across cycles all count toward the level; only the content under review is new each cycle. Bought, bot, or looped views don't count, and bought growth disqualifies an entrant. Instructors verify eligibility, the content standard, and that the views and subscribers are genuine.</p>
-        <p>Your audience grows right here on Dominion: people come into Dominion, <strong>become members, and follow creators</strong> and watch their content in the app — and <strong>members can become creators too</strong>. That is how you build on Dominion itself, toward the level's mark of over 100,000 subscribers.</p>
+        <p>Reach <strong>over 1,000,000 genuine views on one single piece of your content</strong> or <strong>over 100,000 followers</strong> and you have reached the level. The views mark is per piece — views are never added up across pieces. The followers mark is collective — your followers build up across everything you post — <strong>the prize is yours automatically</strong>. Reach it before your 60 days are up and you win right then — no waiting out the run. At 60 days, the instructors review your work from those 60 days and rule made-it-or-not; if not, you are not disqualified — a missed run never disqualifies you. You add more content and continue into the next cycle: one single piece cannot carry you into the next cycle by itself; you put up more content every 60 days. You are not out — you continue, and you can try again. <strong>Your progress carries over:</strong> your followers and your history are never reset — followers gained across cycles all count toward the level; only the content under review is new each cycle. Bought, bot, or looped views don't count, and bought growth disqualifies an entrant. Instructors verify eligibility, the content standard, and that the views and followers are genuine.</p>
+        <p>Your audience grows right here on Dominion: people come into Dominion, <strong>become members, and follow creators</strong> and watch their content in the app — and <strong>members can become creators too</strong>. That is how you build on Dominion itself, toward the level's mark of over 100,000 followers.</p>
       </div>
       <div class="card">
         <h3>The prize</h3>
@@ -1892,7 +1953,7 @@ li p.uf-in:last-child{margin-bottom:0}
       </div>
       <div class="card">
         <h3>The virtual lunch party</h3>
-        <p>Reaching the level also earns you a <strong>virtual lunch party on the Dominion Network channel</strong> — you party around the world with your own subscribers, joining in from across the 134 countries. It is a worldwide celebration, held right here on the channel.</p>
+        <p>Reaching the level also earns you a <strong>virtual lunch party on the Dominion Network channel</strong> — you party around the world with your own followers, joining in from across the 134 countries. It is a worldwide celebration, held right here on the channel.</p>
         <p>Challenge dates and the verifying instructors will be announced here.</p>
       </div>
     </div>
@@ -1918,7 +1979,11 @@ li p.uf-in:last-child{margin-bottom:0}
     <div class="menu-group"><h3>Programs</h3>
       <div class="explore-grid" style="margin-top:0">
         <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
-        <a href="#/film-challenge">Film Challenge<span>The Dominion 7-Day AI Film Challenge — make your own film</span></a>
+        <a href="#/training-youth">Youth &amp; Young Adults — Testing &amp; Certification<span>Youth track</span></a>
+        <a href="#/training-adult">Adults — Testing &amp; Certification<span>Adult track</span></a>
+        <a href="#/agreement-youth">Youth &amp; Young Adult Program Agreement<span>Presented at sign-up</span></a>
+        <a href="#/agreement-adult">Station Partner Agreement<span>Presented at sign-up</span></a>
+        <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
         <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
         <a href="#/team">Team<span>The people on file</span></a>
         <a href="#/experience">Treasurer Experience<span>Background of the network's Treasurer</span></a>
@@ -1942,6 +2007,7 @@ li p.uf-in:last-child{margin-bottom:0}
 
     <div class="menu-group"><h3>Information</h3>
       <div class="explore-grid" style="margin-top:0">
+        <a href="#/connections">Connections<span>Apps · Wallets · Social</span></a>
         <a href="#/press">Press Release<span>Network announcements</span></a>
         <a href="#/contacts">Contacts<span>Reach the network</span></a>
         <a href="#/links">Links<span>Network links</span></a>
@@ -1953,7 +2019,7 @@ li p.uf-in:last-child{margin-bottom:0}
     <p class="credit">Created by OPS' Broker / Shared by OPS' Broker</p>
     <p>Dominion Network — Launch-Ready Demo. Demo only: not live, not launched, not connected. Real Bitcoin payments from your own wallet. No real calls, no real streaming, and no credentials are collected on this page. Demo state lasts for this session only and clears when the page closes.</p>
     <p>Fort Valley, GA HQ context · Dominion Network in partnership with the CEO Network, Bahamas, with Hon. Dr. Deborah Bartlett · Streaming goal: 134 countries incl. the United States (launch goal, not live)</p>
-    <p class="foot-index"><a href="#/home">Home</a> · <a href="#/watch">Watch</a> · <a href="#/live">Live</a> · <a href="#/channels">Channels</a> · <a href="#/community">Community</a> · <a href="#/media">Media</a> · <a href="#/voip">VoIP</a> · <a href="#/training">Training &amp; Certification</a> · <a href="#/film-challenge">Film Challenge</a> · <a href="#/links">Links</a> · <a href="#/connections">Connections</a> · <a href="privacy.html">Privacy Policy</a></p>
+    <p class="foot-index"><a href="#/home">Home</a> · <a href="#/watch">Watch</a> · <a href="#/live">Live</a> · <a href="#/channels">Channels</a> · <a href="#/community">Community</a> · <a href="#/media">Media</a> · <a href="#/voip">VoIP</a> · <a href="#/training">Training &amp; Certification</a> · <a href="#/film-challenge">Self-Growth Contest</a> · <a href="#/links">Links</a> · <a href="#/connections">Connections</a> · <a href="privacy.html">Privacy Policy</a></p>
     <p class="foot-index">© 2026 Omni-Present Solutions, Inc. · Dominion Network — all rights reserved.</p>
   </footer>
 
@@ -2879,6 +2945,7 @@ li p.uf-in:last-child{margin-bottom:0}
   <a href="#/watch"><span class="ti">▶</span>Watch</a>
   <a href="#/live"><span class="ti">●</span>Live</a>
   <a href="#/channels"><span class="ti">▦</span>Channels</a>
+  <a href="#/community"><span class="ti">◍</span>Community</a>
   <a href="#/more"><span class="ti">☰</span>More</a>
 </nav>
 
@@ -2897,7 +2964,7 @@ li p.uf-in:last-child{margin-bottom:0}
     pages.forEach(function(p){ if (p.getAttribute("data-page") === name) found = true; });
     if (!found) name = "home";
     pages.forEach(function(p){ p.classList.toggle("active", p.getAttribute("data-page") === name); });
-    document.querySelectorAll('.side-nav a, nav.tabs a, .tabbar a').forEach(function(a){
+    document.querySelectorAll('.side-nav a, .primary-nav a, .tabbar a').forEach(function(a){
       var on = a.getAttribute("href") === "#/" + name;
       a.classList.toggle("active", on);
       if (on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
@@ -3125,7 +3192,7 @@ li p.uf-in:last-child{margin-bottom:0}
     { label:"Channels", sub:"Page · Station directory", href:"#/channels" },
     { label:"Community", sub:"Page · Profiles, posts, conversation", href:"#/community" },
     { label:"Training & Certification", sub:"Page · Test, certificate, registry", href:"#/training" },
-    { label:"Film Challenge", sub:"Page · Dominion 7-Day AI Film Challenge — make your own film", href:"#/film-challenge" },
+    { label:"Self-Growth Contest", sub:"Page · Dominion Self-Growth Contest — everybody who joins can win", href:"#/film-challenge" },
     { label:"Media — Chat · Video · Streaming", sub:"Page · Chat, theater, library", href:"#/media" },
     { label:"VoIP", sub:"Page · Voice calling", href:"#/voip" },
     { label:"BTC Payments", sub:"Page · Bitcoin payment requests", href:"#/payments" },
