@@ -391,27 +391,6 @@
 <meta name="twitter:title" content="Dominion Network | Live TV, Radio, Video Streaming, Creator Channels &amp; Training" />
 <meta name="twitter:description" content="Dominion Network is a multimedia network in partnership with the CEO Network, Bahamas: live TV and radio, video streaming, creator channels and a virtual theater, plus mass-communication training and certificates for youth, young adults and adults. Radio and TV run now on the CEO Network; Dominion partner stations launch in 2027." />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dominion Network", "description": "Dominion Network is a multimedia network in partnership with the CEO Network, Bahamas: live TV and radio, video streaming, creator channels and a virtual theater, plus mass-communication training and certificates for youth, young adults and adults. Radio and TV run now on the CEO Network; Dominion partner stations launch in 2027.", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Omni-Present Solutions, Inc."}, "url": "https://emperorjayel-ops.github.io/dominion-network/"}</script>
-<style id="uf-style">
-/* User-friendly pass — OPS User-Friendly Standard 2026-12-09: readable lines inside app pages/panels */
-.page p,.panel p{max-width:68ch;line-height:1.6}
-.btn{min-height:44px}
-li p.uf-in{margin:0 0 8px}
-li p.uf-in:last-child{margin-bottom:0}
-</style>
-
-<style id="benchmark-style">
-/* Benchmark rebuild 2026-12-09 — streaming structure (YouTube / Netflix / Hulu patterns):
-   one persistent primary nav, hero + grouped card rows on Home, 48px targets. */
-.primary-nav{position:sticky;top:96px;z-index:29;display:flex;flex-wrap:wrap;gap:8px;background:rgba(8,20,38,.97);border:1px solid var(--line-gold);border-radius:14px;padding:8px;margin:10px 0 4px}
-.primary-nav a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);text-decoration:none;font-weight:700;font-size:.98rem}
-.primary-nav a:hover,.primary-nav a:focus{border-color:var(--gold-dim);color:#fff}
-.primary-nav a.active{background:var(--gold);border-color:var(--gold);color:#141005}
-@media(max-width:680px){.primary-nav{top:92px}.primary-nav a{flex:1 1 30%;font-size:.92rem;padding:10px 6px}}
-.home-row{margin-top:26px}
-.home-row>h3{font-family:"Cinzel",serif;color:#fff;font-size:1.18rem;margin:0 0 4px}
-.home-row .explore-grid{margin-top:10px}
-.tabbar a{min-height:48px}
-</style>
 </head>
 <body>
 <div id="ops-langbar" style="position:sticky;top:0;z-index:2147483000;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:8px 14px;background:#0c1526;border-bottom:2px solid #c9a227;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
@@ -445,7 +424,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <a href="#/links">Links</a><a href="#/wallets">Wallets</a><a href="#/payments">BTC Payments</a>
       <a href="#/alpine">Alpine Gold API</a><a href="#/backoffice">Back Offices</a>
       <a href="#/media">Chat · Video · Streaming</a><a href="#/opensource">Open Source Code</a><a href="#/tools">Tools</a><a href="#/voip">VoIP</a>
-      <a href="#/install">Private Install</a><a href="#/launch">Launch Checklist</a><a href="#/film-challenge">Self-Growth Contest</a><a class="hot" href="#/training">Training &amp; Certification</a>
+      <a href="#/install">Private Install</a><a href="#/launch">Launch Checklist</a><a href="#/film-challenge">Film Challenge</a><a class="hot" href="#/training">Training &amp; Certification</a>
     </nav>
   </aside>
 
@@ -460,14 +439,6 @@ li p.uf-in:last-child{margin-bottom:0}
     </div>
     <a class="tb-hot" href="#/training">Training &amp; Certification</a>
   </div>
-  <nav class="primary-nav" aria-label="Primary">
-    <a href="#/home">Home</a>
-    <a href="#/watch">Watch</a>
-    <a href="#/live">Live</a>
-    <a href="#/channels">Channels</a>
-    <a href="#/community">Community</a>
-    <a href="#/more">More</a>
-  </nav>
 
   <header class="hero page active" id="top" data-page="home">
     <div class="brand-lockup">
@@ -508,57 +479,6 @@ li p.uf-in:last-child{margin-bottom:0}
       <a class="story" href="#/live"><span class="ring"><span class="ava">PS</span></span><small>Peach State Radio</small></a>
     </div>
 
-
-    <!-- Home browse rows (streaming pattern: hero, then grouped rows of cards; every card opens its own page) -->
-    <div class="menu-group home-row"><h3>Watch &amp; Social</h3>
-      <div class="explore-grid" style="margin-top:0">
-        <a href="#/home">Home Feed<span>The social front door</span></a>
-        <a href="#/watch">Watch<span>Shows, music, education, live TV, radio</span></a>
-        <a href="#/live">Live<span>On air now, schedule, pay-per-view</span></a>
-        <a href="#/channels">Channels<span>Network and station partner channels</span></a>
-        <a href="#/community">Community<span>Profiles, posts, conversation</span></a>
-        <a href="#/media">Media<span>Chat, video chat, streaming, virtual theater</span></a>
-        <a href="#/voip">VoIP<span>Voice calling, the open-source way</span></a>
-      </div>
-    </div>
-    <div class="menu-group home-row"><h3>Programs</h3>
-      <div class="explore-grid" style="margin-top:0">
-        <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
-        <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
-        <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
-        <a href="#/team">Team<span>The people on file</span></a>
-        <a href="#/experience">Treasurer Experience<span>Background of the network's Treasurer</span></a>
-        <a href="#/bartlett">Bartlett Media<span>Hon. Dr. Deborah Bartlett — background</span></a>
-        <a href="#/launch">Launch Checklist<span>What is ready, what is waiting</span></a>
-      </div>
-    </div>
-    <div class="menu-group home-row"><h3>Business &amp; Tools</h3>
-      <div class="explore-grid" style="margin-top:0">
-        <a href="#/backoffice">Back Offices<span>Member and administrator demo doors</span></a>
-        <a href="#/payments">BTC Payments<span>Real Bitcoin payment requests</span></a>
-        <a href="#/wallets">Wallets<span>Wallet connections</span></a>
-        <a href="#/alpine">Alpine Gold API<span>Gold-backed currency door</span></a>
-        <a href="#/opensource">Open Source Code<span>The credited open-source bases</span></a>
-        <a href="#/tools">Tools<span>Network tools</span></a>
-        <a href="#/install">Private Install<span>Add Dominion to a phone</span></a>
-        <a href="#/clear-magic-mall">Clear Magic Mall<span>The family marketplace</span></a>
-      </div>
-    </div>
-    <div class="menu-group home-row"><h3>Information</h3>
-      <div class="explore-grid" style="margin-top:0">
-        <a href="#/press">Press Release<span>Network announcements</span></a>
-        <a href="#/contacts">Contacts<span>Reach the network</span></a>
-        <a href="#/links">Links<span>Network links</span></a>
-      </div>
-    </div>
-
-  <a class="fc-banner" href="#/film-challenge">
-    <div class="fc-kicker">The Dominion Self-Growth Contest</div>
-    <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
-    <p>Not a competition. Post your own music, music video, or movie. Reach the level, and the Dominion Network distribution deal is yours.</p>
-    <span class="fc-cta">See the Self-Growth Contest →</span>
-  </a>
-
     <div class="sec-head" style="margin-top:14px"><h2>Home Feed</h2><span class="tag">Social · Sample feed</span></div>
     <p class="sec-intro">The Dominion social front door — shows, music, teaching, and community posts from the network's channels. <strong>Sample feed:</strong> the posts, counts, and live badges below are illustrative previews of the Dominion experience, in the network's own voice. The <strong>CEO Network is broadcasting now</strong> with Hon. Dr. Deborah Bartlett; <strong>Dominion partner stations launch in 2027</strong>. Posts you write on the <a href="#/community">Community page</a> appear at the top of this feed on this device.</p>
     <a class="composer-teaser" href="#/community"><span class="avatar">G</span><span>Share an update with the Dominion community…</span></a>
@@ -590,13 +510,25 @@ li p.uf-in:last-child{margin-bottom:0}
       <a href="#/media">Media<span>Chat, video, streaming, theater &amp; games</span></a>
       <a href="#/voip">VoIP<span>Voice calling, the open-source way</span></a>
       <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
-      <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
+      <a href="#/film-challenge">Film Challenge<span>The Dominion 7-Day AI Film Challenge — make your own film</span></a>
       <a href="#/payments">BTC Payments<span>Real Bitcoin payment requests</span></a>
       <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
     </div>
   </header>
+  <a class="fc-banner" href="#/film-challenge">
+    <div class="fc-kicker">The Dominion Self-Growth Contest · Film Challenge</div>
+    <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
+    <p>Not a competition. Post your own music, music video, or movie. Reach the level, and the Dominion Network distribution deal is yours.</p>
+    <span class="fc-cta">See the Film Challenge →</span>
+  </a>
 
-
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/home">Home</a><a href="#/watch">Watch</a><a href="#/live">Live</a><a href="#/channels">Channels</a><a href="#/community">Community</a>
+    <a href="#/partnership">Partnership</a><a href="#/team">Team</a><a href="#/experience">Experience</a><a href="#/bartlett">Bartlett Media</a><a href="#/press">Press</a><a href="#/contacts">Contacts</a><a href="#/links">Links</a>
+    <a href="#/wallets">Wallets</a><a href="#/payments">BTC Payments</a><a href="#/alpine">Alpine Gold API</a>
+    <a href="#/backoffice">Back Offices</a><a href="#/media">Media</a><a href="#/opensource">Open Source</a><a href="#/tools">Tools</a>
+    <a href="#/voip">VoIP</a><a href="#/install">Private Install</a><a href="#/launch">Launch</a><a href="#/film-challenge">Film Challenge</a><a class="hot" href="#/training">Training &amp; Certification</a>
+  </nav>
 
   <!-- CLEAR MAGIC MALL -->
   <section class="page" id="clear-magic-mall" data-page="clear-magic-mall">
@@ -689,7 +621,7 @@ li p.uf-in:last-child{margin-bottom:0}
         <ul class="tool-list">
           <li><span class="dot"></span><div><b>Media</b><p>Radio, television, and streaming roots from Bartlett Media / CEO Network — including GEMS 105.9 FM and the GEMS New Media Network — joined to Dominion's chat, VoIP, and video platform in this demo.</p></div></li>
           <li><span class="dot"></span><div><b>Reach — launch goal</b><p>Caribbean base in Nassau, The Bahamas, with the Dominion launch goal of 134 countries, the United States being one of them. Goal only — not live reach.</p></div></li>
-          <li><span class="dot wait"></span><div><b>Still to connect</b><p>Real streaming rights, VoIP/video providers, and partner systems are not connected in this demo — see the Launch Checklist below.</p></div></li>
+          <li><span class="dot wait"></span><div><b>Still to connect</b><p>Real streaming rights and partner systems are not connected in this demo — see the Launch Checklist below. App-to-app voice and video calling is the exception: it runs now on live Jitsi Meet rooms from the VoIP page.</p></div></li>
         </ul>
       </div>
     </div>
@@ -1042,7 +974,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="balance"><span class="lbl">Membership (demo)</span><span class="amt">Network Member — demo</span></div>
       <div class="balance"><span class="lbl">BTC demo balance</span><span class="amt">0.0000 BTC</span></div>
       <div class="balance"><span class="lbl">Streaming library (demo)</span><span class="amt">Demo shelves open below</span></div>
-      <div class="balance"><span class="lbl">Chat &amp; video (demo)</span><span class="amt">Demo rooms open below</span></div>
+      <div class="balance"><span class="lbl">Chat (demo) · Voice &amp; video</span><span class="amt">Live call rooms on the VoIP page</span></div>
       <div class="btn-row">
         <a class="btn secondary" href="#/media">Go to Chat &amp; Streaming</a>
         <a class="btn secondary" href="#/payments">Go to BTC Payments</a>
@@ -1148,7 +1080,7 @@ li p.uf-in:last-child{margin-bottom:0}
   <section class="page" id="media" data-page="media">
     <div class="page-bar"><a href="#/home">← Dominion Network home</a></div>
     <div class="sec-head"><h2>Chat · Video Chat · Streaming</h2><span class="tag">Multi-media demo</span></div>
-    <p class="sec-intro">Dominion Network as a multi-media platform: chat, VoIP (on its own page), and video chat, plus a streaming library of books, movies, and music <strong>to uplift, entertain, and educate</strong>. The launch goal is a reach of <strong>134 countries, the United States being one of those countries</strong> — that is Jay's stated launch goal, not live reach or live streaming today. Until real providers and content rights connect, everything here is a demo that runs in this session only.</p>
+    <p class="sec-intro">Dominion Network as a multi-media platform: chat, VoIP (on its own page), and video chat, plus a streaming library of books, movies, and music <strong>to uplift, entertain, and educate</strong>. The launch goal is a reach of <strong>134 countries, the United States being one of those countries</strong> — that is Jay's stated launch goal, not live reach or live streaming today. Until real providers and content rights connect, the panels on this page are demos that run in this session only — the exception is calling itself: app-to-app voice and video calls are live on the <a href="#/voip">VoIP page</a>.</p>
 
     <div class="grid">
       <div class="card">
@@ -1306,7 +1238,7 @@ li p.uf-in:last-child{margin-bottom:0}
         <li><span class="dot"></span><div><b>Asterisk</b> <span class="pill stub">GPL-2.0</span><p>The open-source PBX and telephony engine — the switchboard that routes calls, voicemail, and conference rooms. Dominion's base for the phone-system side of VoIP calling.</p></div></li>
         <li><span class="dot"></span><div><b>FreeSWITCH</b> <span class="pill stub">MPL-1.1</span><p>Open-source telephony platform built for large-scale voice, video, and messaging routing. Stands alongside Asterisk as a switching base for Dominion calling at network scale.</p></div></li>
       </ul>
-      <div class="warn"><strong>Demo honesty:</strong> no VoIP provider, phone number, or calling plan is connected yet, so no real call can be placed from this page. These five projects are pulled and credited as the code foundation — the live calling service stands up when a real provider and integration connect.</div>
+      <div class="warn"><strong>Calling honesty:</strong> app-to-app voice and video calling is live now — the Jitsi Meet rooms and dial-a-code calling on the <a href="#/voip">VoIP page</a> place real calls between people in the app. Dominion calling is <strong>app-to-app only, by design</strong> — it does not call regular phone numbers: no PSTN, no SIP trunk, no calling plan. Both people must be on the app for a call to go through; otherwise it just rings. These five projects are pulled and credited as the code foundation.</div>
     </div>
 
     <div class="card" style="margin-bottom:14px">
@@ -1314,6 +1246,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <p>How members talk inside the virtual world — face to face, out loud, on screen, and in writing:</p>
       <ul class="tool-list">
         <li><span class="dot"></span><div><b>Jitsi Meet + WebRTC</b> <span class="pill stub">Apache-2.0 · BSD-3-Clause</span><p><strong>Video chat, voice chat, and screen sharing.</strong> Jitsi Meet rooms run on the WebRTC engine — members see and hear each other and share their screens, right in the app. These are the same bases credited in the VoIP card above; here they carry the face-to-face layer of the whole world.</p></div></li>
+        <li><span class="dot"></span><div><b>PairDrop</b> <span class="pill stub">GPL-3.0</span><p><strong>Sending pictures, videos, files, and text messages between people on the app</strong> — the send layer of the VoIP page. Open-source peer-to-peer transfer in the browser: devices pair with a six-digit code or a temporary public room, and files travel directly between devices over WebRTC — never uploaded to or stored on a server.</p></div></li>
         <li><span class="dot"></span><div><b>BigBlueButton</b> <span class="pill stub">LGPL-3.0</span><p>Open-source virtual classroom and group-room platform — multi-person video, voice, screen sharing, and shared boards in one room. Dominion's base for larger group rooms, classes, and teaching sessions.</p></div></li>
         <li><span class="dot"></span><div><b>Matrix — with the Element client</b> <span class="pill stub">Apache-2.0</span><p>Open, decentralized protocol for <strong>texting and messaging</strong> — encrypted chats and rooms that federate across independent servers, with Element as the reference app. Dominion's base for member messaging beyond this demo's session-only chat rooms.</p></div></li>
         <li><span class="dot"></span><div><b>XMPP</b> <span class="pill stub">Open standard</span><p>The long-running open standard for instant messaging and presence — the original federated chat protocol. Stands alongside Matrix as a messaging base, so Dominion chat is built on open standards, not one company's closed system.</p></div></li>
@@ -1387,7 +1320,7 @@ li p.uf-in:last-child{margin-bottom:0}
         <li><span class="dot"></span><div><b>Connection Request Builder</b> <span class="pill demo">Working demo below</span><p>Builds a copyable request summary you can send yourself, by your own email or message.</p></div></li>
         <li><span class="dot"></span><div><b>BTC Payment Requests</b> <span class="pill demo">Working above</span><p>Coded, copyable Bitcoin payment requests — real transactions from your own wallet, worldwide.</p></div></li>
         <li><span class="dot"></span><div><b>Alpine Gold API Door</b> <span class="pill demo">Working above</span><p>Builds requests that go to the admin approval queue. Nothing connects until an admin approves — and demos connect nothing real.</p></div></li>
-        <li><span class="dot"></span><div><b>Chat, VoIP &amp; Video</b> <span class="pill demo">Demo panels</span><p>Demo rooms, a device voice check, and a local-only camera preview. Real providers are still needed for live service.</p></div></li>
+        <li><span class="dot"></span><div><b>Chat, VoIP &amp; Video</b> <span class="pill demo">Live rooms + demo panels</span><p>Live Jitsi Meet voice/video rooms and dial-a-code calling from the VoIP page, leave-a-message voice/video recording, and PairDrop sending — pictures, videos, files, and messages to anybody on the app. Session chat, a device voice check, and a local-only camera preview remain demos. Calling is app-to-app only by design — regular phone numbers are not dialed.</p></div></li>
         <li><span class="dot"></span><div><b>Open-Source Codebase</b> <span class="pill demo">Pulled &amp; credited above</span><p>Media bases PeerTube, Jellyfin, and Owncast; telecom bases Linphone, Jitsi Meet, WebRTC, Asterisk, and FreeSWITCH; messaging bases Matrix/Element and XMPP with BigBlueButton group rooms; large-file bases IPFS, WebTorrent, Syncthing, and Nextcloud; gaming bases Sunshine + Moonlight and RetroArch; and the OpenEUICC/EasyEUICC + lpac eSIM foundation shared with HIIYAH — all pulled and credited in the Open Source Code section.</p></div></li>
         <li><span class="dot"></span><div><b>Virtual Theater &amp; Game Room</b> <span class="pill demo">Demo panels</span><p>Watch-together theater (PeerTube/Jellyfin synced playback + Jitsi/WebRTC room layer) and play-together gaming (Sunshine + Moonlight, RetroArch). PlayStation — <b>Coming Soon</b> · Xbox — <b>Coming Soon</b>.</p></div></li>
         <li><span class="dot"></span><div><b>Streaming Library</b> <span class="pill stub">Demo shelves</span><p>Books, movies, and music shelves with generic demo placeholders. Real titles need real rights and a provider.</p></div></li>
@@ -1423,11 +1356,74 @@ li p.uf-in:last-child{margin-bottom:0}
   <!-- VOIP -->
   <section class="page" id="voip" data-page="voip">
     <div class="page-bar"><a href="#/home">← Dominion Network home</a></div>
-    <div class="sec-head"><h2>VoIP Capabilities</h2><span class="tag">Demo stub</span></div>
-    <p class="sec-intro">A demo of how voice will feel inside Dominion Network. The voice check below only plays a short test tone and runs a timer on this device — <strong>it places no call, dials no number, and reaches no one.</strong> VoIP calling is Dominion's first telecom feature, and its open-source code bases — <strong>Linphone, Jitsi Meet, WebRTC, Asterisk, and FreeSWITCH</strong> — are pulled and credited on the <a href="#/opensource">Open Source Code</a> page.</p>
+    <div class="sec-head"><h2>VoIP Capabilities</h2><span class="tag">Live call rooms</span></div>
+    <p class="sec-intro">Real app-to-app voice and video calling is <strong>live now</strong> inside Dominion Network. Calling is <strong>WebRTC voice-over-IP built on public Jitsi Meet</strong> — open-source, browser-based, and working on any device, no install needed for a call — the same approach as the 320 Steppers app and HIIYAH. Open a room below, or dial a code on the pad: both sides open the same room and you are talking. Rooms open in Jitsi in a new tab. <strong>How it works — the Messenger model:</strong> calling is <strong>app-to-app only</strong>. Both people have to be on the app for a call to go through; if the other person is not on the app, the call just rings and nobody picks up. Dominion does not call regular phone numbers — no PSTN, no SIP trunk, by design. If they don't answer, leave them a message below — and from this page you can also send pictures, videos, files, and messages to anybody on the app. The open-source code bases — <strong>Linphone, Jitsi Meet, WebRTC, Asterisk, and FreeSWITCH</strong> — are pulled and credited on the <a href="#/opensource">Open Source Code</a> page. The voice check further down this page is a local demo only — it places no call.</p>
+    <style>
+      .dn-dial-display{background:var(--panel2);border:1px solid var(--line-gold);border-radius:12px;min-height:58px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;letter-spacing:.18em;margin-bottom:12px;color:#fff}
+      .dn-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:340px}
+      .dn-pad button{min-height:56px;font-size:1.3rem;font-weight:700;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;font-family:inherit}
+      .dn-pad button:active{background:var(--gold);color:#141005}
+    </style>
     <div class="grid">
       <div class="card">
-        <h3>Voice check — demo</h3>
+        <h3>Call rooms — live now</h3>
+        <p>Tap a room to open it in Jitsi in a new tab. Anyone who opens the same room is on the call with you — voice, video, and screen sharing. While you're in a room together, the room's built-in chat also sends text messages during the call.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://meet.jit.si/DominionNetworkVoiceRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">🎙 Voice Room</a>
+          <a class="btn" href="https://meet.jit.si/DominionNetworkVideoRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">📹 Video Room</a>
+          <a class="btn" href="https://meet.jit.si/DominionNetworkLive#config.disableDeepLinking=true" target="_blank" rel="noopener">🔴 Go Live — Dominion Network Room</a>
+        </div>
+        <p class="small">On a phone, laptop, or computer — if your browser opens a web page, you can join a call.</p>
+      </div>
+      <div class="card">
+        <h3>Dial a code — call a person</h3>
+        <p>Any code works — a string of numbers is easiest to say out loud or send in a text. Give the same code to the person you are calling: when they dial it here and press Call, you are both in the same room, talking — the same way a phone number puts two people on one call.</p>
+        <div class="dn-dial-display" id="dn-dial-display" aria-live="polite">—</div>
+        <div class="dn-pad" role="group" aria-label="Dial pad">
+          <button type="button" data-dn-digit="1">1</button><button type="button" data-dn-digit="2">2</button><button type="button" data-dn-digit="3">3</button>
+          <button type="button" data-dn-digit="4">4</button><button type="button" data-dn-digit="5">5</button><button type="button" data-dn-digit="6">6</button>
+          <button type="button" data-dn-digit="7">7</button><button type="button" data-dn-digit="8">8</button><button type="button" data-dn-digit="9">9</button>
+          <button type="button" data-dn-digit="*">*</button><button type="button" data-dn-digit="0">0</button><button type="button" id="dn-dial-clear" aria-label="Delete the last digit">⌫</button>
+        </div>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn" type="button" id="dn-dial-voice">🎙 Voice Call</button>
+          <button class="btn secondary" type="button" id="dn-dial-video">📹 Video Call</button>
+        </div>
+        <div class="status" id="dn-dial-status" role="status" aria-live="polite"></div>
+        <p class="small">If the person doesn't answer, your room just rings — you wait in an empty room and nobody picks up. Leave them a message in the next card so they know you called.</p>
+      </div>
+      <div class="card">
+        <h3>Leave a message — no answer</h3>
+        <p>They didn't pick up? Record a message for them right here — voice or video — with your device's microphone and camera. The recording is made and kept on <strong>your device only</strong>: preview it, download it, then send it to them from the Send card below. Nothing is uploaded or stored by this page.</p>
+        <div class="btn-row">
+          <button class="btn" type="button" id="dn-msg-voice">🎙 Record voice message</button>
+          <button class="btn" type="button" id="dn-msg-video">📹 Record video message</button>
+          <button class="btn secondary" type="button" id="dn-msg-stop" disabled>Stop recording</button>
+        </div>
+        <div style="margin-top:10px">
+          <audio id="dn-msg-audio" controls style="display:none;width:100%"></audio>
+          <video id="dn-msg-preview" controls playsinline style="display:none;width:100%;border-radius:12px"></video>
+        </div>
+        <div class="btn-row" style="margin-top:10px">
+          <a class="btn secondary" id="dn-msg-download" href="#" download="dominion-message.webm" style="display:none">⬇ Download my message</a>
+        </div>
+        <div class="status" id="dn-msg-status" role="status" aria-live="polite"></div>
+      </div>
+      <div class="card">
+        <h3>Send pictures, videos, files &amp; messages</h3>
+        <p>Send <strong>whatever you want</strong> to anybody on the app — a picture, a video, any file, or a text message. Sending runs on <strong>PairDrop</strong>, open-source (GPL-3.0) and credited on the <a href="#/opensource">Open Source Code</a> page: files travel <strong>directly between your two devices</strong> over WebRTC — nothing is uploaded to or stored on a server.</p>
+        <ol class="steps">
+          <li><b>Both of you open PairDrop</b> from this app (button below) — no account, no install.</li>
+          <li><b>On the same Wi-Fi?</b> Your devices find each other automatically. <b>On different networks?</b> Pair your devices with the six-digit pairing code, or join the same temporary public room with its five-letter code.</li>
+          <li><b>Tap their device</b> and pick what to send — a picture, a video, any file. They tap accept and it lands on their device. Long-press (or right-click) their device to send a <b>text message</b> instead.</li>
+        </ol>
+        <div class="btn-row">
+          <a class="btn" href="https://pairdrop.net/" target="_blank" rel="noopener">📤 Open PairDrop — Send</a>
+        </div>
+        <p class="small">Text messages also live inside the call rooms: while you're together in a Jitsi room, its built-in chat sends messages during the call.</p>
+      </div>
+      <div class="card">
+        <h3>Voice check — local demo</h3>
         <div class="voip-stage">
           <div class="big" id="voipState">Demo line idle</div>
           <div class="timer" id="voipTimer">00:00</div>
@@ -1441,18 +1437,18 @@ li p.uf-in:last-child{margin-bottom:0}
         <div class="status" id="voipStatus" role="status" aria-live="polite"></div>
       </div>
       <div class="card">
-        <h3>What real VoIP still needs</h3>
-        <p>Before Dominion Network can carry a real call, all of the following have to be chosen and set up. <strong>None of them is in place in this demo:</strong></p>
+        <h3>App-to-app only — by design</h3>
+        <p>Dominion calling works the way Messenger calling works: <strong>both people must be on the app</strong> for a call to go through. If the other person is not on the app, the call just rings and nobody picks up.</p>
         <ul class="tool-list">
-          <li><span class="dot wait"></span><div><b>A VoIP provider</b><p>Not chosen yet. No provider, account, or endpoint is named in this demo, because none has been agreed.</p></div></li>
-          <li><span class="dot wait"></span><div><b>A phone number</b><p>Not assigned yet. This demo shows no number and dials no number.</p></div></li>
-          <li><span class="dot wait"></span><div><b>A calling plan</b><p>Not in place yet. Rates, regions, and minutes would come from the provider once one is chosen.</p></div></li>
+          <li><span class="dot"></span><div><b>App-to-app calling</b><p>Live now — voice and video rooms and dial-a-code calling on public Jitsi Meet, from this page.</p></div></li>
+          <li><span class="dot"></span><div><b>No answer?</b><p>Leave a voice or video message with the recorder on this page, and send pictures, videos, files, and messages to anybody on the app from the Send card.</p></div></li>
+          <li><span class="dot wait"></span><div><b>Regular phone numbers</b><p>Not part of this app — by design. Dominion does not dial regular phone numbers: no PSTN, no SIP trunk, no calling plan. If someone is not on the app, Dominion cannot ring their phone.</p></div></li>
         </ul>
-        <label for="vcTopic" style="margin-top:16px">VoIP connection request — demo stub</label>
+        <label for="vcTopic" style="margin-top:16px">Call invitation — build a note to send</label>
         <select id="vcTopic">
-          <option>Request a VoIP setup discussion</option>
-          <option>Request a voice demo walkthrough</option>
-          <option>Request provider information</option>
+          <option>Invite someone to a Dominion call room</option>
+          <option>Invite someone to dial my call code</option>
+          <option>Tell someone I left them a message</option>
         </select>
         <div class="btn-row">
           <button class="btn" type="button" id="vcBuild">Build VoIP request</button>
@@ -1463,6 +1459,85 @@ li p.uf-in:last-child{margin-bottom:0}
       </div>
     </div>
   </section>
+  <script>
+  (function(){
+    var display = document.getElementById("dn-dial-display");
+    if (!display) return;
+    var status = document.getElementById("dn-dial-status");
+    var code = "";
+    function render(){ display.textContent = code || "—"; }
+    var btns = document.querySelectorAll("[data-dn-digit]");
+    for (var i = 0; i < btns.length; i++){
+      btns[i].addEventListener("click", function(){
+        if (code.length < 12) code += this.getAttribute("data-dn-digit");
+        render();
+      });
+    }
+    var clearBtn = document.getElementById("dn-dial-clear");
+    if (clearBtn) clearBtn.addEventListener("click", function(){ code = code.slice(0, -1); render(); });
+    function dialCall(video){
+      if (!code){
+        if (status) status.textContent = "Dial a code first — any numbers. Give the same code to the person you are calling.";
+        return;
+      }
+      var url = "https://meet.jit.si/DominionNetworkCall" + code + "#config.disableDeepLinking=true" + (video ? "" : "&config.startWithVideoMuted=true");
+      window.open(url, "_blank", "noopener");
+    }
+    var voiceBtn = document.getElementById("dn-dial-voice");
+    if (voiceBtn) voiceBtn.addEventListener("click", function(){ dialCall(false); });
+    var videoBtn = document.getElementById("dn-dial-video");
+    if (videoBtn) videoBtn.addEventListener("click", function(){ dialCall(true); });
+    render();
+  })();
+  </script>
+  <script>
+  (function(){
+    var status = document.getElementById("dn-msg-status");
+    if (!status) return;
+    var voiceBtn = document.getElementById("dn-msg-voice");
+    var videoBtn = document.getElementById("dn-msg-video");
+    var stopBtn = document.getElementById("dn-msg-stop");
+    var audioEl = document.getElementById("dn-msg-audio");
+    var videoEl = document.getElementById("dn-msg-preview");
+    var dl = document.getElementById("dn-msg-download");
+    var recorder = null, chunks = [], stream = null, blobUrl = null;
+    function setBusy(b){ if (voiceBtn) voiceBtn.disabled = b; if (videoBtn) videoBtn.disabled = b; if (stopBtn) stopBtn.disabled = !b; }
+    function start(video){
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined"){
+        status.textContent = "This browser cannot record here. You can still send an existing picture, video, or file from the Send card on this page.";
+        return;
+      }
+      navigator.mediaDevices.getUserMedia(video ? { audio: true, video: true } : { audio: true }).then(function(s){
+        stream = s; chunks = [];
+        try { recorder = new MediaRecorder(s); } catch(e){
+          if (stream){ stream.getTracks().forEach(function(t){ t.stop(); }); stream = null; }
+          status.textContent = "Recording is not supported in this browser. You can still send an existing picture, video, or file from the Send card on this page.";
+          return;
+        }
+        recorder.ondataavailable = function(e){ if (e.data && e.data.size) chunks.push(e.data); };
+        recorder.onstop = function(){
+          if (stream){ stream.getTracks().forEach(function(t){ t.stop(); }); stream = null; }
+          var blob = new Blob(chunks, { type: recorder.mimeType || "video/webm" });
+          if (blobUrl) URL.revokeObjectURL(blobUrl);
+          blobUrl = URL.createObjectURL(blob);
+          if (video){ videoEl.src = blobUrl; videoEl.style.display = "block"; audioEl.style.display = "none"; dl.setAttribute("download", "dominion-video-message.webm"); }
+          else { audioEl.src = blobUrl; audioEl.style.display = "block"; videoEl.style.display = "none"; dl.setAttribute("download", "dominion-voice-message.webm"); }
+          dl.href = blobUrl; dl.style.display = "inline-block";
+          status.textContent = "Message recorded on this device. Preview it above, download it, then send it from the Send card on this page.";
+          setBusy(false);
+        };
+        recorder.start();
+        status.textContent = video ? "Recording your video message… tap Stop when you're done." : "Recording your voice message… tap Stop when you're done.";
+        setBusy(true);
+      }).catch(function(){
+        status.textContent = "Microphone/camera access was not allowed, so nothing was recorded. You can still send an existing picture, video, or file from the Send card on this page.";
+      });
+    }
+    if (voiceBtn) voiceBtn.addEventListener("click", function(){ start(false); });
+    if (videoBtn) videoBtn.addEventListener("click", function(){ start(true); });
+    if (stopBtn) stopBtn.addEventListener("click", function(){ if (recorder && recorder.state !== "inactive") recorder.stop(); });
+  })();
+  </script>
 
   <!-- PRIVATE INSTALL -->
   <section class="page" id="install" data-page="install">
@@ -1521,7 +1596,7 @@ li p.uf-in:last-child{margin-bottom:0}
           <li><span class="dot"></span><div><b>BTC payment requests</b><p>Real amounts in BTC with coded, copyable payment requests — pay from your own wallet, worldwide.</p></div></li>
           <li><span class="dot"></span><div><b>Alpine Gold API door</b><p>Request builder feeding an admin approval queue in the Back Office.</p></div></li>
           <li><span class="dot"></span><div><b>Member &amp; Admin back offices</b><p>Role-separated demo logins, member dashboard, admin queue, and Content Studio (session-only).</p></div></li>
-          <li><span class="dot"></span><div><b>Chat, VoIP &amp; video demos</b><p>Session chat rooms, device voice check, local-only camera preview.</p></div></li>
+          <li><span class="dot"></span><div><b>Chat demos + live VoIP/video calling</b><p>Session chat rooms, device voice check, local-only camera preview — plus live Jitsi Meet voice/video rooms and dial-a-code app-to-app calling from the VoIP page, leave-a-message recording, and PairDrop picture/video/file/message sending.</p></div></li>
           <li><span class="dot"></span><div><b>Streaming shelves</b><p>Books, movies, and music demo shelves with generic placeholders.</p></div></li>
           <li><span class="dot"></span><div><b>Open-source code pulled &amp; credited</b><p>Media (PeerTube, Jellyfin, Owncast), telecom/VoIP (WebRTC, Jitsi Meet, Linphone, Asterisk, FreeSWITCH), messaging (Matrix/Element, XMPP, BigBlueButton), large files (IPFS, WebTorrent, Syncthing, Nextcloud), gaming (Sunshine + Moonlight, RetroArch), and the OpenEUICC/EasyEUICC + lpac eSIM foundation shared with HIIYAH — with a copyable attribution manifest.</p></div></li>
           <li><span class="dot"></span><div><b>Private install guides</b><p>Add-to-Home-Screen steps for Android and iPhone, no store needed.</p></div></li>
@@ -1533,11 +1608,11 @@ li p.uf-in:last-child{margin-bottom:0}
         <ul class="tool-list">
           <li><span class="dot wait"></span><div><b>Press release</b><p>Awaiting the press release text to fill the Press slot.</p></div></li>
           <li><span class="dot wait"></span><div><b>Email list</b><p>Awaiting the email list to fill the Contacts slot.</p></div></li>
-          <li><span class="dot wait"></span><div><b>VoIP provider, number &amp; plan</b><p>None chosen yet — required before any real call or video service.</p></div></li>
+          <li><span class="dot wait"></span><div><b>Regular phone numbers (PSTN)</b><p>Not part of this app — by design. Dominion calling is app-to-app only (the Messenger model): both people must be on the app, or the call just rings. No PSTN provider, number, or plan is needed or planned.</p></div></li>
           <li><span class="dot wait"></span><div><b>Wallet public addresses</b><p>A public receiving address (never a seed phrase) is needed before real BTC payments.</p></div></li>
           <li><span class="dot wait"></span><div><b>Alpine Gold API details</b><p>Endpoint and partner terms still needed — no endpoint has been provided.</p></div></li>
           <li><span class="dot wait"></span><div><b>Real streaming rights &amp; provider</b><p>Real books, movies, and music need licensed rights and a streaming provider before the 134-country goal can go live.</p></div></li>
-          <li><span class="dot wait"></span><div><b>Live open-source integrations</b><p>The credited bases (PeerTube/Jellyfin/Owncast, Jitsi/WebRTC rooms and theater sync, Matrix/XMPP messaging, IPFS/WebTorrent/Syncthing/Nextcloud file movement, Sunshine + Moonlight / RetroArch gaming) need their real servers and integrations connected before any of it is live service.</p></div></li>
+          <li><span class="dot wait"></span><div><b>Live open-source integrations</b><p>The credited bases (PeerTube/Jellyfin/Owncast, Jitsi/WebRTC theater sync, Matrix/XMPP messaging, IPFS/WebTorrent/Syncthing/Nextcloud file movement, Sunshine + Moonlight / RetroArch gaming) need their real servers and integrations connected before any of it is live service. The Jitsi call rooms themselves are already live from the VoIP page.</p></div></li>
           <li><span class="dot wait"></span><div><b>PlayStation — Coming Soon · Xbox — Coming Soon</b></div></li>
           <li><span class="dot wait"></span><div><b>Private APK / TestFlight build</b><p>A signed Android APK and/or an iOS TestFlight build still need to be created and hosted for native private install.</p></div></li>
           <li><span class="dot wait"></span><div><b>Platform invites for Treasurerjayel@p3smartcity.com</b><p>Recorded in the access protocol: that email is invited inside each platform (email, social media, LinkedIn, TikTok, media outlets) at the lowest role covering send-and-monitor. Not yet confirmed done.</p></div></li>
@@ -1909,7 +1984,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="fc-head">The first contest of its kind — <em>everybody who joins can win.</em></div>
       <p>Not a competition. You compete only with yourself. Post your own work, grow it, reach the level — the deal is yours.</p>
     </div>
-    <div class="sec-head"><h2>Dominion Self-Growth Contest</h2><span class="tag">Dates to be announced</span></div>
+    <div class="sec-head"><h2>Dominion 7-Day AI Film Challenge</h2><span class="tag">Dates to be announced</span></div>
     <p class="sec-intro">The first contest of its kind — <strong>a contest on self-growth</strong>, on Dominion Network. This is <strong>not a competition</strong>: there is no single winner and nobody has to beat anybody. <strong>Everybody who joins can win.</strong> Entry is free. Your content <strong>runs for 60 days for review</strong> — reach the level before the run ends and the prize is yours automatically, no waiting out the 60 days. Miss it, and that content's run is done: the next cycle starts when you add more content — and your followers and your history carry over.</p>
     <div class="grid">
       <div class="card">
@@ -1943,8 +2018,8 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="card">
         <h3>The level</h3>
         <p>Your content lives on the <strong>Dominion channel</strong>, and people come and <strong>watch it</strong>. This is <strong>not voting</strong> — no votes or likes are sold or counted, and nobody has to like anything; they just come and watch.</p>
-        <p>Reach <strong>over 1,000,000 genuine views on one single piece of your content</strong> or <strong>over 100,000 followers</strong> and you have reached the level. The views mark is per piece — views are never added up across pieces. The followers mark is collective — your followers build up across everything you post — <strong>the prize is yours automatically</strong>. Reach it before your 60 days are up and you win right then — no waiting out the run. At 60 days, the instructors review your work from those 60 days and rule made-it-or-not; if not, you are not disqualified — a missed run never disqualifies you. You add more content and continue into the next cycle: one single piece cannot carry you into the next cycle by itself; you put up more content every 60 days. You are not out — you continue, and you can try again. <strong>Your progress carries over:</strong> your followers and your history are never reset — followers gained across cycles all count toward the level; only the content under review is new each cycle. Bought, bot, or looped views don't count, and bought growth disqualifies an entrant. Instructors verify eligibility, the content standard, and that the views and followers are genuine.</p>
-        <p>Your audience grows right here on Dominion: people come into Dominion, <strong>become members, and follow creators</strong> and watch their content in the app — and <strong>members can become creators too</strong>. That is how you build on Dominion itself, toward the level's mark of over 100,000 followers.</p>
+        <p>Reach <strong>over 1,000,000 genuine views on one single piece of your content</strong> or <strong>over 100,000 subscribers</strong> and you have reached the level. The views mark is per piece — views are never added up across pieces. The subscribers mark is collective — your followers build up across everything you post — <strong>the prize is yours automatically</strong>. Reach it before your 60 days are up and you win right then — no waiting out the run. At 60 days, the instructors review your work from those 60 days and rule made-it-or-not; if not, that content's run is done — it is disqualified for that cycle — and the next cycle starts when you add more content: one single piece cannot carry you into the next cycle by itself; you put up more content every 60 days. You are not out — you continue, and you can try again. <strong>Your progress carries over:</strong> your followers and your history are never reset — followers gained across cycles all count toward the level; only the content under review is new each cycle. Bought, bot, or looped views don't count, and bought growth disqualifies an entrant. Instructors verify eligibility, the content standard, and that the views and subscribers are genuine.</p>
+        <p>Your audience grows right here on Dominion: people come into Dominion, <strong>become members, and follow creators</strong> and watch their content in the app — and <strong>members can become creators too</strong>. That is how you build on Dominion itself, toward the level's mark of over 100,000 subscribers.</p>
       </div>
       <div class="card">
         <h3>The prize</h3>
@@ -1953,7 +2028,7 @@ li p.uf-in:last-child{margin-bottom:0}
       </div>
       <div class="card">
         <h3>The virtual lunch party</h3>
-        <p>Reaching the level also earns you a <strong>virtual lunch party on the Dominion Network channel</strong> — you party around the world with your own followers, joining in from across the 134 countries. It is a worldwide celebration, held right here on the channel.</p>
+        <p>Reaching the level also earns you a <strong>virtual lunch party on the Dominion Network channel</strong> — you party around the world with your own subscribers, joining in from across the 134 countries. It is a worldwide celebration, held right here on the channel.</p>
         <p>Challenge dates and the verifying instructors will be announced here.</p>
       </div>
     </div>
@@ -1979,11 +2054,7 @@ li p.uf-in:last-child{margin-bottom:0}
     <div class="menu-group"><h3>Programs</h3>
       <div class="explore-grid" style="margin-top:0">
         <a href="#/training">Training &amp; Certification<span>Youth &amp; Young Adults · Adults — test, certificate, registry</span></a>
-        <a href="#/training-youth">Youth &amp; Young Adults — Testing &amp; Certification<span>Youth track</span></a>
-        <a href="#/training-adult">Adults — Testing &amp; Certification<span>Adult track</span></a>
-        <a href="#/agreement-youth">Youth &amp; Young Adult Program Agreement<span>Presented at sign-up</span></a>
-        <a href="#/agreement-adult">Station Partner Agreement<span>Presented at sign-up</span></a>
-        <a href="#/film-challenge">Self-Growth Contest<span>The Dominion Self-Growth Contest — everybody who joins can win</span></a>
+        <a href="#/film-challenge">Film Challenge<span>The Dominion 7-Day AI Film Challenge — make your own film</span></a>
         <a href="#/partnership">Partnership<span>Dominion × CEO Network, Bahamas</span></a>
         <a href="#/team">Team<span>The people on file</span></a>
         <a href="#/experience">Treasurer Experience<span>Background of the network's Treasurer</span></a>
@@ -2007,7 +2078,6 @@ li p.uf-in:last-child{margin-bottom:0}
 
     <div class="menu-group"><h3>Information</h3>
       <div class="explore-grid" style="margin-top:0">
-        <a href="#/connections">Connections<span>Apps · Wallets · Social</span></a>
         <a href="#/press">Press Release<span>Network announcements</span></a>
         <a href="#/contacts">Contacts<span>Reach the network</span></a>
         <a href="#/links">Links<span>Network links</span></a>
@@ -2017,9 +2087,9 @@ li p.uf-in:last-child{margin-bottom:0}
 
   <footer>
     <p class="credit">Created by OPS' Broker / Shared by OPS' Broker</p>
-    <p>Dominion Network — Launch-Ready Demo. Demo only: not live, not launched, not connected. Real Bitcoin payments from your own wallet. No real calls, no real streaming, and no credentials are collected on this page. Demo state lasts for this session only and clears when the page closes.</p>
+    <p>Dominion Network — Launch-Ready Demo. Demo only: not live, not launched, not connected. Real Bitcoin payments from your own wallet. App-to-app voice and video calling is live on the VoIP page (Jitsi Meet rooms); no real streaming, and no credentials are collected on this page. Demo state lasts for this session only and clears when the page closes.</p>
     <p>Fort Valley, GA HQ context · Dominion Network in partnership with the CEO Network, Bahamas, with Hon. Dr. Deborah Bartlett · Streaming goal: 134 countries incl. the United States (launch goal, not live)</p>
-    <p class="foot-index"><a href="#/home">Home</a> · <a href="#/watch">Watch</a> · <a href="#/live">Live</a> · <a href="#/channels">Channels</a> · <a href="#/community">Community</a> · <a href="#/media">Media</a> · <a href="#/voip">VoIP</a> · <a href="#/training">Training &amp; Certification</a> · <a href="#/film-challenge">Self-Growth Contest</a> · <a href="#/links">Links</a> · <a href="#/connections">Connections</a> · <a href="privacy.html">Privacy Policy</a></p>
+    <p class="foot-index"><a href="#/home">Home</a> · <a href="#/watch">Watch</a> · <a href="#/live">Live</a> · <a href="#/channels">Channels</a> · <a href="#/community">Community</a> · <a href="#/media">Media</a> · <a href="#/voip">VoIP</a> · <a href="#/training">Training &amp; Certification</a> · <a href="#/film-challenge">Film Challenge</a> · <a href="#/links">Links</a> · <a href="#/connections">Connections</a> · <a href="privacy.html">Privacy Policy</a></p>
     <p class="foot-index">© 2026 Omni-Present Solutions, Inc. · Dominion Network — all rights reserved.</p>
   </footer>
 
@@ -2394,7 +2464,7 @@ li p.uf-in:last-child{margin-bottom:0}
   var camStream = null;
   $("camStart").addEventListener("click", function(){
     if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
-      setStatus($("camStatus"), "This browser does not offer camera access here. The video panel stays a demo — no call can be placed.", true); return;
+      setStatus($("camStatus"), "This browser does not offer camera access here. This panel stays a local preview demo — for a real call, use the live rooms on the VoIP page.", true); return;
     }
     navigator.mediaDevices.getUserMedia({ video: true, audio: false }).then(function(stream){
       camStream = stream;
@@ -2484,18 +2554,18 @@ li p.uf-in:last-child{margin-bottom:0}
   var vcText = "";
   $("vcBuild").addEventListener("click", function(){
     vcText = [
-      "DOMINION NETWORK — VoIP REQUEST (DEMO STUB)",
-      "Request code: " + code("DN-VOIP"),
-      "Request: " + $("vcTopic").value,
-      "What real VoIP still needs first: a VoIP provider, a phone number, and a calling plan — none is chosen or attached yet.",
-      "Status: Demo summary only — nothing was sent and no call can be placed from this page."
+      "DOMINION NETWORK — CALL INVITATION (built on this device)",
+      "Invitation code: " + code("DN-VOIP"),
+      "Invitation: " + $("vcTopic").value,
+      "Call me on Dominion Network: open the app, go to the VoIP page, and open the Voice Room — or dial the same call code I give you on the dial pad. Both of us have to be on the app for the call to go through; if you're not on the app, it just rings.",
+      "Status: Note built on this device only — nothing was sent. Copy it and send it yourself."
     ].join("\n");
     $("vcOut").textContent = vcText;
-    setStatus($("vcStatus"), "Demo VoIP request built. Copy it and send it yourself.");
+    setStatus($("vcStatus"), "Invitation note built. Copy it and send it yourself.");
   });
   $("vcCopy").addEventListener("click", function(){
-    if(!vcText){ setStatus($("vcStatus"), "Build the VoIP request first, then copy it.", true); return; }
-    copyText(vcText, $("vcStatus"), "VoIP request copied.");
+    if(!vcText){ setStatus($("vcStatus"), "Build the invitation note first, then copy it.", true); return; }
+    copyText(vcText, $("vcStatus"), "Invitation note copied.");
   });
 
   /* ---- Content Studio picture editing (admin, session-only) ---- */
@@ -2945,7 +3015,6 @@ li p.uf-in:last-child{margin-bottom:0}
   <a href="#/watch"><span class="ti">▶</span>Watch</a>
   <a href="#/live"><span class="ti">●</span>Live</a>
   <a href="#/channels"><span class="ti">▦</span>Channels</a>
-  <a href="#/community"><span class="ti">◍</span>Community</a>
   <a href="#/more"><span class="ti">☰</span>More</a>
 </nav>
 
@@ -2964,7 +3033,7 @@ li p.uf-in:last-child{margin-bottom:0}
     pages.forEach(function(p){ if (p.getAttribute("data-page") === name) found = true; });
     if (!found) name = "home";
     pages.forEach(function(p){ p.classList.toggle("active", p.getAttribute("data-page") === name); });
-    document.querySelectorAll('.side-nav a, .primary-nav a, .tabbar a').forEach(function(a){
+    document.querySelectorAll('.side-nav a, nav.tabs a, .tabbar a').forEach(function(a){
       var on = a.getAttribute("href") === "#/" + name;
       a.classList.toggle("active", on);
       if (on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
@@ -3192,7 +3261,7 @@ li p.uf-in:last-child{margin-bottom:0}
     { label:"Channels", sub:"Page · Station directory", href:"#/channels" },
     { label:"Community", sub:"Page · Profiles, posts, conversation", href:"#/community" },
     { label:"Training & Certification", sub:"Page · Test, certificate, registry", href:"#/training" },
-    { label:"Self-Growth Contest", sub:"Page · Dominion Self-Growth Contest — everybody who joins can win", href:"#/film-challenge" },
+    { label:"Film Challenge", sub:"Page · Dominion 7-Day AI Film Challenge — make your own film", href:"#/film-challenge" },
     { label:"Media — Chat · Video · Streaming", sub:"Page · Chat, theater, library", href:"#/media" },
     { label:"VoIP", sub:"Page · Voice calling", href:"#/voip" },
     { label:"BTC Payments", sub:"Page · Bitcoin payment requests", href:"#/payments" },
