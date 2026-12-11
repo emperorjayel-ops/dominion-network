@@ -1369,9 +1369,9 @@
         <h3>Call rooms — live now</h3>
         <p>Tap a room to open it in Jitsi in a new tab. Anyone who opens the same room is on the call with you — voice, video, and screen sharing. While you're in a room together, the room's built-in chat also sends text messages during the call.</p>
         <div class="btn-row">
-          <a class="btn" href="https://meet.jit.si/DominionNetworkVoiceRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">🎙 Voice Room</a>
-          <a class="btn" href="https://meet.jit.si/DominionNetworkVideoRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">📹 Video Room</a>
-          <a class="btn" href="https://meet.jit.si/DominionNetworkLive#config.disableDeepLinking=true" target="_blank" rel="noopener">🔴 Go Live — Dominion Network Room</a>
+          <a class="btn" href="https://meet.ffmuc.net/DominionNetworkVoiceRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">🎙 Voice Room</a>
+          <a class="btn" href="https://meet.ffmuc.net/DominionNetworkVideoRoom#config.disableDeepLinking=true" target="_blank" rel="noopener">📹 Video Room</a>
+          <a class="btn" href="https://meet.ffmuc.net/DominionNetworkLive#config.disableDeepLinking=true" target="_blank" rel="noopener">🔴 Go Live — Dominion Network Room</a>
         </div>
         <p class="small">On a phone, laptop, or computer — if your browser opens a web page, you can join a call.</p>
       </div>
@@ -1480,7 +1480,7 @@
         if (status) status.textContent = "Dial a code first — any numbers. Give the same code to the person you are calling.";
         return;
       }
-      var url = "https://meet.jit.si/DominionNetworkCall" + code + "#config.disableDeepLinking=true" + (video ? "" : "&config.startWithVideoMuted=true");
+      var url = "https://meet.ffmuc.net/DominionNetworkCall" + code + "#config.disableDeepLinking=true" + (video ? "" : "&config.startWithVideoMuted=true");
       window.open(url, "_blank", "noopener");
     }
     var voiceBtn = document.getElementById("dn-dial-voice");
