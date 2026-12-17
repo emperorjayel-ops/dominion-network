@@ -6,7 +6,7 @@ Created by OPS' Broker
 
 **Dominion Network** — the media and telecommunications network of OMNI-PRESENT SOLUTIONS, INC, built in partnership with the **CEO Network (Bahamas)** and **Hon. Dr. Deborah Bartlett**. Stated reach goal: 134 countries including the U.S. (a launch goal — not live reach; never present it as current reach). Owner: Honorable Jay Ladon Dickey Sr. EL.
 
-Front domain: **dominionnetwork.metaverse**. Google Play package: `com.omnipresentsolutions.dominionnetwork`.
+Front domain: **emperorjayel-ops.github.io/dominion-network**. Google Play package: `com.omnipresentsolutions.dominionnetwork`.
 
 ## Tech in this folder
 

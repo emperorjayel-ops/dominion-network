@@ -2,7 +2,7 @@
 
 Dominion Network app — self-contained web build (`index.html`), exported from the live app on 2026-11-23.
 
-Front domain: dominionnetwork.metaverse
+Front domain: emperorjayel-ops.github.io/dominion-network
 
 **Training, Testing & Certification (staged first version, added 2026-12-05):** the app carries a "Training, Testing & Certification" section modeled on the EPA / Grants.gov / FEMA / E-Verify flow. The entry is a **hot link** — highlighted in gold in both the sidebar and the toolbar/tabs — and opens into **two audience sections**: **Youth & Young Adults** (participants ages 5–21, with parent/guardian information taken on the record and never shown in public search results) and **Adults** (station partners). Each section runs the same flow for its track: participant information entry, an online module test (Mass Communication, 10 questions, 80% pass mark; Syndication, Publishing, and Multimedia question banks still in build), an on-screen Certificate of Completion on passing (name, date, generated certificate number `DN-<year>-<sequence>`), a shared registry the record is saved into, and a verify/search box by name or certificate number. A verified record carries the holder's **TV & radio account activation-eligibility** status (staged: an eligibility status on the record only — no live account system is connected). Staged honestly: the registry lives in the visitor's browser (localStorage) on that device only — no server, no central database yet. The full database-backed build is specified in `dominion-testing-certification-system-requirements.md`, filed with the Dominion Network certificates.
 
